@@ -5,6 +5,9 @@
 ### Personalized Weather Intelligence for India
 
 **SIH 2026 • Problem Statement SIH26076**
+Problem Statement Title	
+Development of personalized homepage for 'Mausam' mobile application:
+Organization	Ministry of Earth Sciences (MoES)
 
 ### Developed by **MACET NEXUS**
 
@@ -31,7 +34,7 @@
 
 ### 🚀 Live Prototype
 
-<a href="https://muskan-7-august.netlify.app/">
+<a href="https://sih-2026-macet-nexus.vercel.app/">
   <img src="https://img.shields.io/badge/🌐%20OPEN%20LIVE%20APP-MAUSAM%20GANGA-2E5945?style=for-the-badge">
 </a>
 
@@ -313,14 +316,17 @@ Actionable Recommendation
 
 ### Deployment
 
-* Netlify
+* Vercel
 * GitHub
 
 ---
 
 # 📱 Application Screenshots
 
-> 📌 **Images can be added later. Replace the placeholder filenames with your actual screenshots.**
+## 🎉 Welcome Page
+
+<img src="assets/screenshots/welcome.png" alt="MAUSAM GANGA Homepage" width="90%">
+
 
 ### 🏠 Personalized Homepage
 
@@ -330,13 +336,13 @@ Actionable Recommendation
 
 <img src="assets/screenshots/persona-selection.png" alt="Persona Selection" width="90%">
 
-### 📍 Location & GPS
+### 📍 Select Language
 
 <img src="assets/screenshots/location.png" alt="Location Selection" width="90%">
 
 ### 🌦️ Weather Dashboard
 
-<img src="assets/screenshots/weather-dashboard.png" alt="Weather Dashboard" width="90%">
+<img src="assets/screenshots/homepage.png" alt="Weather Dashboard" width="90%">
 
 ### 🤖 AI Weather Intelligence
 
@@ -344,17 +350,17 @@ Actionable Recommendation
 
 ---
 
-# 👥 MACET NEXUS — Team
+# 👥 MACET NEXUS 2024  — Team
 
 ## 🚀 Team Members
 
 > 📌 Add the real member names, photos and final roles when you are ready.
 
-### 👤 Member 01 — Team Leader
+### 👤  01 — Team Leader
 
 <img src="assets/team/member-01.png" alt="Team Member 01" width="150">
 
-**Name:** `YOUR NAME`
+**Name:** MD ADIL
 
 **Role:** Team Leader • Project Lead
 
@@ -373,7 +379,7 @@ Actionable Recommendation
 
 <img src="assets/team/member-02.png" alt="Team Member 02" width="150">
 
-**Name:** `MEMBER NAME`
+**Name:** MD KAMRAN
 
 **Role:** Frontend & UI Developer
 
@@ -391,7 +397,7 @@ Actionable Recommendation
 
 <img src="assets/team/member-03.png" alt="Team Member 03" width="150">
 
-**Name:** `MEMBER NAME`
+**Name:** MOHAMMAD SUFIYAN
 
 **Role:** API & Integration Developer
 
@@ -409,7 +415,7 @@ Actionable Recommendation
 
 <img src="assets/team/member-04.png" alt="Team Member 04" width="150">
 
-**Name:** `MEMBER NAME`
+**Name:** MD KAUSAR ANSARI
 
 **Role:** AI / Data & Decision Engine Developer
 
@@ -427,7 +433,7 @@ Actionable Recommendation
 
 <img src="assets/team/member-05.png" alt="Team Member 05" width="150">
 
-**Name:** `MEMBER NAME`
+**Name:** FARIYA AKBAR
 
 **Role:** Research & Documentation
 
@@ -440,6 +446,23 @@ Actionable Recommendation
 * Presentation support
 
 ---
+
+---
+### 👤 Member 06 — Lead Presenter & Pitcher
+
+<img src="assets/team/member-05.png" alt="Swarn Deep" width="150">
+
+ **Name:** SWARN DEEP
+ **Role:** Lead Presenter / Team Spokesperson
+ **Responsibilities:**
+  * Main Presenter (Pitcher) during Jury evaluation rounds
+  * Explaining the solution, business model, and uniqueness to judges
+  * Leading the Q&A session and handling jury questions effectively
+ 
+---
+
+
+
 
 ## 📸 Complete Team
 
@@ -629,12 +652,12 @@ Before publishing a production version:
 | 🆔 Problem Statement | SIH26076                                           |
 | 📌 Category          | Software                                           |
 | 🌦️ Project          | MAUSAM GANGA                                       |
-| 👥 Team              | MACET NEXUS                                        |
+| 👥 Team              | MACET NEXUS 2024                                       |
 | 🏫 Institution       | Maulana Azad College of Engineering and Technology |
 | 📍 Location          | Patna, Bihar, India                                |
 | 📱 Platform          | Progressive Web App                                |
 | 🚀 Prototype         | Ready                                              |
-| 🌐 Deployment        | Netlify                                            |
+| 🌐 Deployment        | Github, Vercel                                            |
 
 ---
 
@@ -648,7 +671,7 @@ Before publishing a production version:
 
 <br>
 
-### 👨‍💻 Built by **MACET NEXUS**
+### 👨‍💻 Built by **MACET NEXUS 2024**
 
 **For Smart India Hackathon 2026**
 
@@ -666,8 +689,8 @@ Before publishing a production version:
 
 <div align="center">
 
-### 🏆 SIH 2026 • MACET NEXUS • SIH26076
+### 🏆 SIH 2026 • MACET NEXUS 2024 • 
 
-**© 2026 MACET NEXUS**
+**© 2026 MACET NEXUS 2024**
 
 </div>
