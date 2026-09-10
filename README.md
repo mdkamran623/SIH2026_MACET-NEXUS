@@ -325,7 +325,7 @@ Actionable Recommendation
 
 ## 🎉 Welcome Page
 
-<img src="assets/screenshots/welcome.jpeg" alt="MAUSAM GANGA Homepage" width="90%">
+<img src="assets/screenshots/welcome.jpeg" alt="MAUSAM GANGA Homepage" width="50%">
 
 
 ### 🏠 Personalized Homepage
