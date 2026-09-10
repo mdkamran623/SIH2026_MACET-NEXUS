@@ -2724,7 +2724,7 @@ function renderAIConfidence(w) {
     }, 300);
   }
   const accEl = document.getElementById("aiAccuracyLabel");
-  if (accEl) accEl.textContent = `${t("ai_accuracy")}: ${(confidence - 4).toFixed(1)}%`;
+  if (accEl) accEl.textContent = "Data completeness: --% 🥅";
 }
 
 function renderAIInsights(w) {
@@ -3011,7 +3011,7 @@ function applyAIDashboardTranslations() {
   setText("aiDashSubtitle", t("ai_dash_subtitle"));
   setText("aiLiveLabel", t("ai_live"));
   setText("aiConfidenceLabel", t("ai_confidence"));
-  setText("aiModelLabel", t("ai_model"));
+  setText("aiModelLabel", "Rule-Based Decision Engine ⚙");
   setText("aiUpdatedLabel", t("ai_updated_now"));
   setText("aiInsightsTitle", "⚡ " + t("ai_insights_title"));
   setText("aiTempChartTitle", "📈 " + t("ai_temp_chart_title"));
