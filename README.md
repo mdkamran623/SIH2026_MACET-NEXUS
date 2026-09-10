@@ -648,8 +648,8 @@ Before publishing a production version:
 | 🏆 Hackathon         | Smart India Hackathon 2026                         |
 | 🆔 Problem Statement | SIH26076                                           |
 | 📌 Category          | Software                                           |
-| 🌦️ Project          | MAUSAM GANGA                                       |
-| 👥 Team              | MACET NEXUS 2024                                       |
+| 🌦️ Project          | MAUSAM GANGA                                        |
+| 👥 Team              | MACET NEXUS                                        |
 | 🏫 Institution       | Maulana Azad College of Engineering and Technology |
 | 📍 Location          | Patna, Bihar, India                                |
 | 📱 Platform          | Progressive Web App                                |
@@ -668,7 +668,7 @@ Before publishing a production version:
 
 <br>
 
-### 👨‍💻 Built by **MACET NEXUS 2024**
+### 👨‍💻 Built by **MACET NEXUS **
 
 **For Smart India Hackathon 2026**
 
@@ -686,8 +686,8 @@ Before publishing a production version:
 
 <div align="center">
 
-### 🏆 SIH 2026 • MACET NEXUS 2024 • 
+### 🏆 SIH 2026 • MACET NEXUS  • 
 
-**© 2026 MACET NEXUS 2024**
+**© 2026 MACET NEXUS **
 
 </div>
