@@ -330,7 +330,7 @@ Actionable Recommendation
 
 ### 🏠 Personalized Homepage
 
-<img src="assets/screehshots/persona-selection.jpeg" alt="MAUSAM GANGA Homepage" width="50%">
+<img src="assets/screenshots/persona-selection.jpeg" alt="MAUSAM GANGA Homepage" width="50%">
 
 
 ### 📍 Select Language
