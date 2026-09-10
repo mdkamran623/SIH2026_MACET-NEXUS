@@ -325,28 +325,28 @@ Actionable Recommendation
 
 ## 🎉 Welcome Page
 
-<img src="assets/screenshots/welcome.png" alt="MAUSAM GANGA Homepage" width="90%">
+<img src="assets/screenshots/welcome.jpeg" alt="MAUSAM GANGA Homepage" width="90%">
 
 
 ### 🏠 Personalized Homepage
 
-<img src="assets/screenshots/homepage.png" alt="MAUSAM GANGA Homepage" width="90%">
+<img src="assets/screenshots/homepage.jpeg" alt="MAUSAM GANGA Homepage" width="90%">
 
 ### 🎭 Persona Selection
 
-<img src="assets/screenshots/persona-selection.png" alt="Persona Selection" width="90%">
+<img src="assets/screenshots/persona-selection.jpeg" alt="Persona Selection" width="90%">
 
 ### 📍 Select Language
 
-<img src="assets/screenshots/location.png" alt="Location Selection" width="90%">
+<img src="assets/screenshots/location.jpeg" alt="Location Selection" width="90%">
 
 ### 🌦️ Weather Dashboard
 
-<img src="assets/screenshots/homepage.png" alt="Weather Dashboard" width="90%">
+<img src="assets/screenshots/homepage.jpeg" alt="Weather Dashboard" width="90%">
 
 ### 🤖 AI Weather Intelligence
 
-<img src="assets/screenshots/ai-dashboard.png" alt="AI Weather Intelligence" width="90%">
+<img src="assets/screenshots/ai-dashboard.jpeg" alt="AI Weather Intelligence" width="90%">
 
 ---
 
