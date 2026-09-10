@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+    <meta name="theme-color" content="#0a1a2f">
+    <meta name="description" content="Mausam Ganga – Personalized Weather Intelligence by MACET NEXUS">
+    <meta name="application-name" content="Mausam Ganga">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="apple-mobile-web-app-title" content="Mausam Ganga">
+    <title>Mausam Ganga - Personalized Weather Intelligence</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="manifest" href="manifest.json">
+</head>
+<body>
+    <div id="app">
+        <!-- Cinematic Intro -->
+         
+        <div id="introSplash" class="intro-splash" aria-label="Welcome to Mausam Ganga">
+            
+            <div class="intro-sky-grid"></div>
+            <div class="intro-stars" aria-hidden="true"></div>
+            <div class="intro-orbit orbit-a" aria-hidden="true"></div>
+            <div class="intro-orbit orbit-b" aria-hidden="true"></div>
+            <div class="intro-glow glow-a" aria-hidden="true"></div>
+            <div class="intro-glow glow-b" aria-hidden="true"></div>
+            <div class="intro-cloud cloud-a" aria-hidden="true">☁</div>
+            <div class="intro-cloud cloud-b" aria-hidden="true">☁</div>
+            <div class="intro-rain" aria-hidden="true"></div>
+            <div class="intro-content">
+                <div class="intro-kicker"><span></span> INTELLIGENT WEATHER • PERSONALIZED APP <span></span></div>
+                <div class="intro-logo-wrap">
+                    <div class="intro-ring ring-1"></div>
+                    <div class="intro-ring ring-2"></div>
+                    <img src="assets/app-logo.png" class="intro-logo" alt="Mausam Ganga app logo">
+                </div>
+                <div class="intro-welcome">WELCOME TO</div>
+                <h1 class="intro-title"><span>MAUSAM</span> GANGA</h1>
+                <p class="intro-subtitle">Weather that understands <strong>India</strong>.</p>
+                <p class="intro-description"></p>
+                <div class="intro-pills" aria-hidden="true">
+                    <div><b>01</b> Understand</div><div><b>02</b> Personalize</div><div><b>03</b> Decide</div>
+                </div>
+                <button id="btnIntroEnter" class="intro-enter-btn" type="button">
+                    <span class="intro-btn-shine"></span>
+                    <span class="intro-enter-icon">✦</span>
+                    View Live Weather →
+                    <span class="intro-arrow">→</span>
+                </button>
+                <div class="intro-loading"><span class="intro-loading-bar"></span><span></span></div>
+            </div>
+            <button id="btnIntroSkip" class="intro-skip" type="button"><span></span></button>
+            <div class="intro-corner intro-corner-tl"></div><div class="intro-corner intro-corner-br"></div>
+            <div class="intro-scroll-hint"><span>↓</span></div>
+        </div>
+
+        <!-- Welcome Page -->
+        <div id="welcomePage" class="welcome-page">
+            <div class="welcome-bg-animation">
+                <div class="welcome-sun"></div>
+                <div class="welcome-cloud wc-1">⛅</div>
+                <div class="welcome-cloud wc-2">☁️</div>
+                <div class="welcome-cloud wc-3">☁️</div>
+                <div class="welcome-raindrops"></div>
+            </div>
+            <div class="welcome-content">
+                <div class="welcome-logo">
+                    <div class="logo-ring-wrap">
+                        <img src="assets/app-logo.png" class="logo-icon-img" alt="Mausam Ganga">
+                    </div>
+                    <h1>MAUSAM GANGA</h1>
+                    <p class="tagline">Personalized Weather Intelligence for Everyone <br><span class="welcome-byline">Built for India. Powered by OpenWeather Map.</span><br>Created By Team <strong style="color:#ffd54f;">MACET NEXUS</strong></p>
+                </div>
+                <div class="welcome-features">
+                    <div class="feature-item">
+                        <span class="feature-icon">⚡</span>
+                        <span class="feature-text">Real-time Weather</span>
+                    </div>
+                    <div class="feature-item">
+                        <span class="feature-icon">🤖</span>
+                        <span class="feature-text">AI Insights</span>
+                    </div>
+                    <div class="feature-item">
+                        <span class="feature-icon">🎙️</span>
+                        <span class="feature-text">Voice Commands</span>
+                    </div>
+                    <div class="feature-item">
+                        <span class="feature-icon">🌍</span>
+                        <span class="feature-text">Multi-Language</span>
+                    </div>
+                </div>
+                <button class="btn-primary" id="btnWelcomeNext">Start Your Personalized Journey <span class="btn-arrow">→</span></button>
+            </div>
+        </div>
+
+        <!-- Onboarding -->
+        <div id="onboarding" class="onboarding" style="display:none;">
+            <div class="onboarding-progress">
+                <div class="step active" data-step="1"><span class="step-num">1</span><span class="step-text">Personas</span></div>
+                <div class="step-line"></div>
+                <div class="step" data-step="2"><span class="step-num">2</span><span class="step-text">Language</span></div>
+                <div class="step-line"></div>
+                <div class="step" data-step="3"><span class="step-num">3</span><span class="step-text">Location</span></div>
+            </div>
+            <div class="onboarding-logo">
+                <img src="assets/app-logo.png" class="logo-icon-img" alt="Mausam Ganga">
+                <h1 id="onboardingTitle">MAUSAM GANGA</h1>
+                <p class="tagline" id="onboardingTagline">Personalized Weather Intelligence</p>
+            </div>
+            <!-- Step 1 -->
+            <div class="onboarding-step" data-step="1">
+                <div class="onboarding-section">
+                    <h2 id="choosePersonasTitle">Choose Your Persona</h2>
+                    <p class="section-desc" id="choosePersonasDesc">Choose <strong>one</strong> persona to create your personalized home page</p>
+                    <div class="single-persona-badge">◉ ONE PERSONA • ONE PERSONALIZED HOME</div>
+                    <div class="persona-grid" id="personaGrid">
+                        <div class="persona-card" data-persona="health">
+                            <span class="persona-icon">🩺</span>
+                            <span class="persona-name">Health</span>
+                            <span class="persona-desc">AQI, UV, Pollen</span>
+                        </div>
+                        <div class="persona-card" data-persona="fitness">
+                            <span class="persona-icon">🏃</span>
+                            <span class="persona-name">Fitness</span>
+                            <span class="persona-desc">Running scores</span>
+                        </div>
+                        <div class="persona-card" data-persona="beach">
+                            <span class="persona-icon">🏖️</span>
+                            <span class="persona-name">Beach</span>
+                            <span class="persona-desc">Waves, tides</span>
+                        </div>
+                        <div class="persona-card" data-persona="traveler">
+                            <span class="persona-icon">✈️</span>
+                            <span class="persona-name">Traveler</span>
+                            <span class="persona-desc">Trip weather</span>
+                        </div>
+                        <div class="persona-card" data-persona="family">
+                            <span class="persona-icon">👨‍👩‍👧</span>
+                            <span class="persona-name">Family</span>
+                            <span class="persona-desc">Commute alerts</span>
+                        </div>
+                        <div class="persona-card" data-persona="farmer">
+                            <span class="persona-icon">🌾</span>
+                            <span class="persona-name">Farmer</span>
+                            <span class="persona-desc">Crop & rain advisory</span>
+                        </div>
+                        <div class="persona-card" data-persona="student">
+                            <span class="persona-icon">📚</span>
+                            <span class="persona-name">Student</span>
+                            <span class="persona-desc">Study & focus index</span>
+                        </div>
+                        <div class="persona-card" data-persona="driver">
+                            <span class="persona-icon">🚗</span>
+                            <span class="persona-name">Driver</span>
+                            <span class="persona-desc">Road & visibility</span>
+                        </div>
+                        <div class="persona-card" data-persona="event">
+                            <span class="persona-icon">🎉</span>
+                            <span class="persona-name">Event</span>
+                            <span class="persona-desc">Wedding, Birthday, Party</span>
+                        </div>
+                        <div class="persona-card" data-persona="general">
+                            <span class="persona-icon">🌤️</span>
+                            <span class="persona-name">General</span>
+                            <span class="persona-desc">All-in-one</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- Step 2 -->
+            <div class="onboarding-step" data-step="2" style="display:none;">
+                <div class="onboarding-section">
+                    <h2 id="languageSectionTitle">Select Language</h2>
+                    <p class="section-desc">Choose your language — your Mausam Ganga experience will adapt instantly.</p>
+                    <div class="lang-selector" id="langSelector"></div>
+                </div>
+            </div>
+            <!-- Step 3 -->
+            <div class="onboarding-step" data-step="3" style="display:none;">
+                <div class="onboarding-section">
+                    <h2 id="locationSectionTitle">📍 Set Your Location</h2>
+                    <div class="location-input-wrap">
+                        <span class="location-icon">📍</span>
+                        <input type="text" class="location-input" id="locationInput" placeholder="Search city..." autocomplete="off">
+                    </div>
+                    <div class="location-suggestions" id="locationSuggestions"></div>
+                    <button class="btn-gps" id="btnGps">
+                        <span>🛰️</span> Use Current Location (GPS)
+                    </button>
+                </div>
+            </div>
+            <button class="btn-primary" id="btnNextStep" style="display:block;">Next →</button>
+            <button class="btn-primary" id="btnGetStarted" disabled>Get Started →</button>
+        </div>
+
+        <!-- Main App -->
+        <div id="mainApp" class="main-app" style="display:none;">
+            <div class="app-header">
+                <div class="header-left">
+                    <img src="assets/app-logo.png" class="header-app-icon" alt="Mausam Ganga">
+                    <div>
+                        <div class="app-name">MAUSAM GANGA</div>
+                        <div class="header-location" id="headerLocation">
+                            <span>📍</span> <span id="currentLocationName">--</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="header-actions">
+                    <button class="header-btn voice-btn" id="btnVoice" title="Voice Command">🎙️</button>
+                    <button class="header-btn" id="btnSearch">🔍</button>
+                    <button class="header-btn" id="btnRefresh">🔄</button>
+                </div>
+            </div>
+
+            <div id="homePage">
+                <div class="weather-hero">
+                    <div class="weather-icon-large" id="weatherIconLarge">🌤️</div>
+                    <div class="temp"><span id="currentTemp">--</span><span class="degree">°</span></div>
+                    <div class="condition" id="currentCondition">--</div>
+                    <div class="feels-like" id="feelsLike">Feels like --°</div>
+                    <div class="location-name"><span>📍</span> <span id="heroLocation">--</span></div>
+                </div>
+                <div class="quick-metrics">
+                    <div class="quick-metric">
+                        <div class="qm-icon">💧</div>
+                        <div class="qm-value" id="qmHumidity">--%</div>
+                        <div class="qm-label" id="qmHumidityLabel">Humidity</div>
+                    </div>
+                    <div class="quick-metric">
+                        <div class="qm-icon">💨</div>
+                        <div class="qm-value" id="qmWind">--</div>
+                        <div class="qm-label" id="qmWindLabel">Wind km/h</div>
+                    </div>
+                    <div class="quick-metric">
+                        <div class="qm-icon">🔆</div>
+                        <div class="qm-value" id="qmUv">--</div>
+                        <div class="qm-label" id="qmUvLabel">UV Index</div>
+                    </div>
+                    <div class="quick-metric">
+                        <div class="qm-icon">🌡️</div>
+                        <div class="qm-value" id="qmPressure">--</div>
+                        <div class="qm-label">hPa</div>
+                    </div>
+                </div>
+                <div class="smart-cards-container">
+                    <div class="section-title">
+                        <span id="smartCardsTitle">⚡ Smart Cards</span>
+                        <span class="badge" id="cardCountBadge">0</span>
+                    </div>
+                    <div id="smartCards"></div>
+                    <section id="decisionCenter" class="decision-center" aria-live="polite">
+                        <div class="decision-head">
+                            <div>
+                                <div class="decision-kicker">SIH26076 • PERSONALIZED WEATHER</div>
+                                <h2>✨ Recommended For You</h2>
+                                <p id="decisionSubtitle">Your weather, your persona, your next best action.</p>
+                            </div>
+                            <div id="personalizationScore" class="personalization-score">100% personalized</div>
+                        </div>
+                        <div id="decisionAlert" class="decision-alert" hidden></div>
+                        <div id="decisionGrid" class="decision-grid"></div>
+                        <div class="decision-footer">
+                            <span>🧠 Decision engine</span>
+                            <span id="decisionDataNote">Using live weather & forecast signals</span>
+                        </div>
+                    </section>
+                </div>
+                <div class="hourly-forecast">
+                    <div class="section-title" id="hourlyTitle">🕐 Hourly Forecast</div>
+                    <div class="hourly-scroll" id="hourlyForecast"></div>
+                </div>
+                <div class="daily-forecast">
+                    <div class="section-title" id="dailyTitle">📅 7-Day Forecast</div>
+                    <div id="dailyForecast"></div>
+                </div>
+            </div>
+
+            <!-- Settings -->
+            <div id="settingsPage" class="settings-page">
+                <div class="profile-header">
+                    <div class="profile-avatar" id="profileAvatar">👤</div>
+                    <div class="profile-name" id="profileName">Mausam Ganga User</div>
+                    <div class="profile-personas" id="profilePersonas"></div>
+                </div>
+                <div class="settings-group">
+                    <div class="settings-group-title" id="settingsGroupPrefs">Preferences</div>
+                    <div class="settings-item" id="settingsPersonas">
+                        <div class="settings-left"><span class="settings-icon">🎭</span><span class="settings-label" id="settingsMyPersonasLabel">My Personas</span></div>
+                        <span class="settings-value" id="settingsPersonasValue">Edit →</span>
+                    </div>
+                    <div class="settings-item" id="settingsLocation">
+                        <div class="settings-left"><span class="settings-icon">📍</span><span class="settings-label" id="settingsLocationLabel">Location</span></div>
+                        <span class="settings-value" id="settingsLocationValue">--</span>
+                    </div>
+                    <div class="settings-item">
+                        <div class="settings-left"><span class="settings-icon">🌡️</span><span class="settings-label" id="settingsTempUnitLabel">Temperature Unit</span></div>
+                        <span class="settings-value">°C</span>
+                    </div>
+                </div>
+                <div class="settings-group">
+                    <div class="settings-group-title" id="settingsLangSectionTitle">Select Language</div>
+                    <div class="lang-selector lang-selector-settings" id="settingsLangSelector"></div>
+                </div>
+                <div class="settings-group">
+                    <div class="settings-group-title" id="settingsGroupNotif">Notifications</div>
+                    <div class="settings-item">
+                        <div class="settings-left"><span class="settings-icon">🌧️</span><span class="settings-label" id="settingsRainAlertsLabel">Rain Alerts</span></div>
+                        <div class="toggle-switch active" data-setting="rainAlerts"><div class="toggle-knob"></div></div>
+                    </div>
+                    <div class="settings-item">
+                        <div class="settings-left"><span class="settings-icon">⚠️</span><span class="settings-label" id="settingsSevereWeatherLabel">Severe Weather</span></div>
+                        <div class="toggle-switch active" data-setting="severeAlerts"><div class="toggle-knob"></div></div>
+                    </div>
+                    <div class="settings-item">
+                        <div class="settings-left"><span class="settings-icon">🕔</span><span class="settings-label" id="settingsDailySummaryLabel">Daily Summary</span></div>
+                        <div class="toggle-switch" data-setting="dailySummary"><div class="toggle-knob"></div></div>
+                    </div>
+                </div>
+                <div class="settings-group">
+                    <div class="settings-group-title" id="settingsGroupAbout">About</div>
+                    <div class="settings-item">
+                        <div class="settings-left"><span class="settings-icon">ℹ️</span><span class="settings-label" id="settingsVersionLabel">Version</span></div>
+                        <span class="settings-value">1.0.0 SIH</span>
+                    </div>
+                    <div class="settings-item" id="btnReset">
+                        <div class="settings-left"><span class="settings-icon">🔄</span><span class="settings-label" id="settingsResetLabel">Reset App</span></div>
+                        <span class="settings-value">→</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- AI Dashboard -->
+            <div id="aiPage" class="ai-page">
+                <div class="ai-dashboard">
+                    <div class="ai-dash-header">
+                        <div class="ai-dash-icon">🤖</div>
+                        <div class="ai-dash-title-group">
+                            <div class="ai-dash-title" id="aiDashTitle">AI Weather Intelligence</div>
+                            <div class="ai-dash-subtitle" id="aiDashSubtitle">Advanced predictive analysis & insights</div>
+                        </div>
+                        <div class="ai-live-badge"><span class="ai-live-dot"></span><span id="aiLiveLabel">LIVE</span></div>
+                    </div>
+                    <div class="ai-confidence-card">
+                        <div class="ai-confidence-ring">
+                            <svg viewBox="0 0 120 120" class="ai-confidence-svg">
+                                <circle cx="60" cy="60" r="52" fill="none" stroke="rgba(255,255,255,0.1)" stroke-width="8"/>
+                                <circle id="aiConfidenceArc" cx="60" cy="60" r="52" fill="none" stroke="url(#aiGrad)" stroke-width="8" stroke-linecap="round" stroke-dasharray="327" stroke-dashoffset="327" transform="rotate(-90 60 60)"/>
+                                <defs>
+                                    <linearGradient id="aiGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                                        <stop offset="0%" style="stop-color:#4dd0e1"/>
+                                        <stop offset="50%" style="stop-color:#7c4dff"/>
+                                        <stop offset="100%" style="stop-color:#ff5e6c"/>
+                                    </linearGradient>
+                                </defs>
+                            </svg>
+                            <div class="ai-confidence-center">
+                                <div class="ai-confidence-value" id="aiConfidenceValue">--</div>
+                                <div class="ai-confidence-label" id="aiConfidenceLabel">Confidence</div>
+                            </div>
+                        </div>
+                        <div class="ai-confidence-info">
+                            <div class="ai-info-row"><span class="ai-info-icon">📊</span><span class="ai-info-text" id="aiModelLabel">Rule-Based Decision Engine ⚙</span></div>
+                            <div class="ai-info-row"><span class="ai-info-icon">🔄</span><span class="ai-info-text" id="aiUpdatedLabel">Updated just now</span></div>
+                            <div class="ai-info-row"><span class="ai-info-icon">🎯</span><span class="ai-info-text" id="aiAccuracyLabel">Data completeness: --% 🥅</span></div>
+                        </div>
+                    </div>
+                    <div class="ai-section-title" id="aiInsightsTitle">⚡ AI Predictive Insights</div>
+                    <div class="ai-insights-grid" id="aiInsightsGrid"></div>
+                    <div class="ai-chart-card">
+                        <div class="ai-chart-header"><span class="ai-chart-title" id="aiTempChartTitle">📈 24-Hour Temperature Trend</span><span class="ai-chart-badge" id="aiTempTrend">--</span></div>
+                        <div class="ai-chart-container"><svg id="aiTempChart" class="ai-chart-svg" viewBox="0 0 340 160" preserveAspectRatio="none"></svg><div class="ai-chart-labels" id="aiTempLabels"></div></div>
+                    </div>
+                    <div class="ai-chart-card">
+                        <div class="ai-chart-header"><span class="ai-chart-title" id="aiRainChartTitle">🌧️ Precipitation Probability</span><span class="ai-chart-badge" id="aiRainTrend">--</span></div>
+                        <div class="ai-chart-container"><svg id="aiRainChart" class="ai-chart-svg" viewBox="0 0 340 160" preserveAspectRatio="none"></svg><div class="ai-chart-labels" id="aiRainLabels"></div></div>
+                    </div>
+                    <div class="ai-section-title" id="aiRiskTitle">⚠️ AI Risk Analysis</div>
+                    <div class="ai-risk-grid" id="aiRiskGrid"></div>
+                    <div class="ai-recommendation-card">
+                        <div class="ai-rec-header"><span class="ai-rec-icon">🧠</span><span class="ai-rec-title" id="aiRecTitle">AI Recommendation Engine</span></div>
+                        <div class="ai-rec-content" id="aiRecContent"></div>
+                        <div class="ai-rec-actions" id="aiRecActions"></div>
+                    </div>
+                    <div class="ai-section-title" id="aiPatternTitle">🔬 Pattern Analysis</div>
+                    <div class="ai-pattern-card" id="aiPatternCard"></div>
+                    <div class="ai-section-title" id="aiAnomalyTitle">🚨 Anomaly Detection</div>
+                    <div class="ai-anomaly-list" id="aiAnomalyList"></div>
+                </div>
+            </div>
+
+            <!-- Bottom Nav -->
+            <div class="bottom-nav">
+                <button class="nav-item active" data-page="home"><span class="nav-icon">🏠</span><span class="nav-label">Home</span></button>
+                <button class="nav-item" data-page="ai"><span class="nav-icon">🤖</span><span class="nav-label">AI</span></button>
+                <button class="nav-item" data-page="alerts"><span class="nav-icon">🔔</span><span class="nav-label">Alerts</span></button>
+                <button class="nav-item" data-page="settings"><span class="nav-icon">⚙️</span><span class="nav-label">Settings</span></button>
+            </div>
+        </div>
+
+        <!-- Search Overlay -->
+        <div id="searchOverlay" class="search-overlay">
+            <div class="search-header">
+                <button class="back-btn" id="searchBack">←</button>
+                <div class="location-input-wrap" style="flex:1;">
+                    <span class="location-icon">🔍</span>
+                    <input type="text" class="location-input" id="searchInput" placeholder="Search city..." autocomplete="off">
+                </div>
+            </div>
+            <div class="location-suggestions" id="searchResults" style="flex:1; overflow-y:auto;"></div>
+        </div>
+
+        <!-- Top Center Install Modal -->
+<div id="installModal" class="install-modal">
+    <div class="install-modal-box">
+        <img src="assets/app-logo.png" alt="Mausam Ganga" class="install-logo">
+        <div class="install-text">
+            <h3>Mausam Ganga App</h3>
+            <p></p>
+        </div>
+        <div class="install-actions">
+            <button id="installModalYes" class="btn-install-yes">Install Now 📲</button>
+            <button id="installModalNo" class="btn-install-no">✕</button>
+        </div>
+    </div>
+</div>
+
+    <script src="translations.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
