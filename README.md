@@ -21,7 +21,7 @@ Organization	Ministry of Earth Sciences (MoES)
 
 <!-- 🔶 MACET INTERNAL HACKATHON BANNER -->
 
-<img src="assets/macet-internal-hackathon-banner.png" alt="MACET Internal Hackathon Banner" width="100%">
+<img src="assets/macet-internal-hackathon-banner.jpeg" alt="MACET Internal Hackathon Banner" width="100%">
 
 <br><br>
 
@@ -56,32 +56,227 @@ The application combines real-time weather information with personalized recomme
 
 ## 📌 Problem Statement
 
-### SIH26076
+<div align="center">
 
-**Development of personalized homepage for "Mausam" mobile application**
+### 🏆 SIH26076 — Smart India Hackathon 2026
 
-The objective is to develop a personalized homepage that can adapt weather information and recommendations according to different user needs.
+# Development of Personalized Homepage for "Mausam" Mobile Application
 
-Different users require different weather information.
+**Ministry of Earth Sciences (MoES)**
+**India Meteorological Department (IMD)**
 
-For example:
-
-* 🌾 Farmers need crop and rainfall information.
-* 🏃 Fitness users need outdoor activity conditions.
-* ✈️ Travellers need trip-weather information.
-* 🚗 Drivers need visibility and road-related conditions.
-* 👨‍👩‍👧 Families need commute and weather alerts.
-* 📚 Students may benefit from study/focus-oriented weather information.
-
-MAUSAM GANGA addresses this requirement through a **persona-driven personalized weather experience**.
+</div>
 
 ---
+
+### 🎯 Problem Overview
+
+The **Mausam** mobile application provides weather information to users, but different users have different weather-related needs. A **farmer, traveler, fitness enthusiast, parent, commuter, or event planner** may require completely different information from the same weather data.
+
+The objective of **SIH26076** is to develop a **personalized homepage** for the Mausam mobile application that dynamically presents the most relevant weather information, alerts, and recommendations according to the user's needs and selected profile.
+
+---
+
+### 📋 Problem Statement Details
+
+| **Parameter**               | **Details**                           |
+| --------------------------- | ------------------------------------- |
+| 🆔 **Problem Statement ID** | **SIH26076**                          |
+| 🏆 **Hackathon**            | Smart India Hackathon 2026            |
+| 🏢 **Organization**         | Ministry of Earth Sciences (MoES)     |
+| 🛰️ **Department**          | India Meteorological Department (IMD) |
+| 💻 **Category**             | Software                              |
+| 📱 **Application**          | Mausam Mobile Application             |
+| 🎯 **Core Objective**       | Personalized Weather Homepage         |
+| 🧩 **Theme**                | Smart Automation / Miscellaneous*     |
+
+> **Note:** Public SIH 2026 archives currently show inconsistent theme labeling for SIH26076 ("Smart Automation" on some listings and "Miscellaneous" on others). The problem ID, title, organization, department, and software category are consistent.
+
+---
+
+## 👥 Target User Profiles
+
+The personalized homepage should adapt the information displayed according to different user requirements.
+
+<table>
+<tr>
+
+<td width="50%" valign="top">
+
+### 🩺 1. Health-Conscious Users
+
+* Air Quality Index (AQI)
+* Pollen count
+* UV Index
+* Humidity levels
+* Weather conditions relevant to allergies, asthma, and skin sensitivity
+
+</td>
+
+<td width="50%" valign="top">
+
+### 🏃 2. Outdoor Fitness Enthusiasts
+
+* Sunrise & sunset timings
+* Best running hours
+* Wind speed
+* Heat alerts
+* Weather conditions for outdoor activities
+
+</td>
+
+</tr>
+
+<tr>
+
+<td width="50%" valign="top">
+
+### 🏖️ 3. Beachgoers & Surfers
+
+* Sea conditions
+* Tide timings
+* Wave height
+* Water temperature
+* Relevant coastal weather information
+
+</td>
+
+<td width="50%" valign="top">
+
+### ✈️ 4. Travelers
+
+* Saved destinations
+* Severe weather alerts
+* Flight-related weather information
+* Destination weather
+* Packing suggestions based on weather conditions
+
+</td>
+
+</tr>
+
+<tr>
+
+<td width="50%" valign="top">
+
+### 👨‍👩‍👧 5. Parents & Families
+
+* School commute conditions
+* Rain alerts
+* Severe weather warnings
+* Daily weather conditions
+* Safety-focused weather information
+
+</td>
+
+<td width="50%" valign="top">
+
+### 🌱 6. Agriculture & Gardeners
+
+* Soil moisture
+* Rainfall predictions
+* Frost alerts
+* Seasonal planting guidance
+* Agriculture-focused weather information
+
+</td>
+
+</tr>
+
+<tr>
+
+<td width="50%" valign="top">
+
+### 🚗 7. Commuters
+
+* Traffic-related weather information
+* Visibility conditions
+* Storm alerts
+* Fog alerts
+* Travel-impacting weather conditions
+
+</td>
+
+<td width="50%" valign="top">
+
+### 🎪 8. Event Planners
+
+* Extended weather forecasts
+* Probability of rain
+* Comfort Index
+* Outdoor event conditions
+* Weather information for weddings and gatherings
+
+</td>
+
+</tr>
+</table>
+
+---
+
+## 💡 Core Requirement
+
+The homepage should **adapt according to the user's selected needs** instead of displaying the same weather information to everyone.
+
+### Example
+
+
+                 USER PROFILE
+                       │
+                       ▼
+              PERSONALIZATION ENGINE
+                       │
+        ┌──────────────┼──────────────┐
+        ▼              ▼              ▼
+     FARMER         TRAVELER       FITNESS
+        │              │              │
+        ▼              ▼              ▼
+ Soil Moisture     Destination     Running Hours
+ Rainfall          Alerts           UV / Heat
+ Frost Alerts      Packing Tips     Wind Speed
+        │              │              │
+        └──────────────┼──────────────┘
+                       ▼
+             PERSONALIZED HOMEPAGE
+
+---
+
+## 🚨 Safety & Priority
+
+Personalization should **not hide important weather warnings**.
+
+Severe weather alerts and critical warnings should remain highly visible regardless of the user's selected profile.
+
+This ensures that personalization improves convenience **without compromising weather safety**.
+
+---
+
+## 🌦️ Expected Outcome
+
+The proposed solution should provide:
+
+* 👤 **User-centric personalization**
+* 🌤️ **Relevant weather information**
+* 🔔 **Important weather alerts**
+* 📊 **Dynamic information cards**
+* 🌱 **Agriculture-focused insights**
+* ✈️ **Travel-oriented recommendations**
+* 🏃 **Fitness-focused weather guidance**
+* 🩺 **Health-related weather information**
+* 🚗 **Commute & visibility information**
+* 🎪 **Event planning assistance**
+
+### 🚀 Vision
+
+> **“One weather platform, personalized for every user.”**
+
+The goal of **MAUSAM GANGA** is to transform weather information from a generic forecast into a **personalized, intelligent, and user-focused weather experience**.
+
 
 # 💡 Our Solution
 
 MAUSAM GANGA allows users to configure their weather experience through:
 
-```text
                     USER
                       │
                       ▼
@@ -121,9 +316,6 @@ MAUSAM GANGA allows users to configure their weather experience through:
              │ Personalized   │
              │ Homepage       │
              └─────────────────┘
-```
-
----
 
 # ✨ Key Features
 
@@ -513,7 +705,7 @@ Actionable Recommendation
 
 <div align="center">
 
-<img src="assets/macet-internal-hackathon-banner.png" alt="MACET Internal Hackathon" width="100%">
+<img src="assets/macet-internal-hackathon-banner.jpeg" alt="MACET Internal Hackathon" width="100%">
 
 ### 🏆 MACET INTERNAL HACKATHON 2026
 
