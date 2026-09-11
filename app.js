@@ -61,7 +61,7 @@ const WEATHER_CODES = {
   67: { label: "Freezing rain", icon: "🌧️", bg: "rain" },
   71: { label: "Slight snow", icon: "🌨️", bg: "snow" },
   73: { label: "Snow", icon: "❄️", bg: "snow" },
-  75: { label: "HeZavy snow", icon: "❄️", bg: "snow" },
+  75: { label: "Heavy snow", icon: "❄️", bg: "snow" },
   77: { label: "Snow grains", icon: "🌨️", bg: "snow" },
   80: { label: "Rain showers", icon: "🌦️", bg: "rain" },
   81: { label: "Rain showers", icon: "🌧️", bg: "rain" },
@@ -702,112 +702,48 @@ function setText(id, text) {
 
 // ============================================
 // LOCATION SEARCH
-// ==========================================
-
-// ============================================
-// LOCATION SEARCH
 // ============================================
 async function searchLocations(query, container, isOnboarding = false) {
   try {
-    const cleanQuery = query.trim();
-
-    if (cleanQuery.length < 2) {
-      container.innerHTML = "";
-      return;
-    }
-
     const langCode = (state.user.language || "en").substring(0, 2);
-
-    const res = await fetch(
-      `https://geocoding-api.open-meteo.com/v1/search?name=${encodeURIComponent(cleanQuery)}&count=8&language=${langCode}&format=json`
-    );
-
-    if (!res.ok) {
-      throw new Error(`Geocoding HTTP ${res.status}`);
-    }
-
+    const res = await fetch(`https://geocoding-api.open-meteo.com/v1/search?name=${encodeURIComponent(query)}&count=8&language=${langCode}&format=json`);
     const data = await res.json();
-
     if (!data.results || data.results.length === 0) {
-      container.innerHTML =
-        '<div style="padding:16px;text-align:center;color:rgba(255,255,255,0.4);font-size:13px;">' +
-        t("no_cities") +
-        "</div>";
+      container.innerHTML = '<div style="padding:16px;text-align:center;color:rgba(255,255,255,0.4);font-size:13px;">' + t("no_cities") + "</div>";
       return;
     }
-
-    // 🇮🇳 India results first
-    data.results.sort((a, b) => {
-      const aIndia = a.country_code === "IN" ? 1 : 0;
-      const bIndia = b.country_code === "IN" ? 1 : 0;
-
-      if (aIndia !== bIndia) {
-        return bIndia - aIndia;
-      }
-
-      return (Number(b.population) || 0) - (Number(a.population) || 0);
-    });
-
     container.innerHTML = "";
-
     data.results.forEach(loc => {
       const item = document.createElement("div");
       item.className = "location-suggestion-item";
-
       const countryFlag = countryToFlag(loc.country_code);
-
-      item.innerHTML =
-        `<span>${countryFlag}</span> ` +
-        `<span><strong>${loc.name}</strong>, ` +
-        `${loc.admin1 || ""} ${loc.country || ""}</span>`;
-
+      item.innerHTML = `<span>${countryFlag}</span> <span><strong>${loc.name}</strong>, ${loc.admin1 || ""} ${loc.country || ""}</span>`;
       item.addEventListener("click", () => {
-        state.user.location = {
-          name: `${loc.name}${loc.admin1 ? ", " + loc.admin1 : ""}`,
-          lat: Number(loc.latitude),
-          lon: Number(loc.longitude)
-        };
-
+        state.user.location = { name: `${loc.name}${loc.admin1 ? ", " + loc.admin1 : ""}`, lat: loc.latitude, lon: loc.longitude };
         if (isOnboarding) {
-          const locationInput = document.getElementById("locationInput");
-
-          if (locationInput) {
-            locationInput.value = state.user.location.name;
-          }
-
+          document.getElementById("locationInput").value = state.user.location.name;
           const btnGetStarted = document.getElementById("btnGetStarted");
-
-          if (btnGetStarted) {
-            btnGetStarted.disabled =
-              state.user.personas.length === 0;
-          }
-
+          if (btnGetStarted) btnGetStarted.disabled = state.user.personas.length === 0;
           container.innerHTML = "";
-
         } else {
-          const searchInput = document.getElementById("searchInput");
-          const searchOverlay = document.getElementById("searchOverlay");
-
-          if (searchInput) searchInput.value = "";
-          if (searchOverlay) searchOverlay.classList.remove("active");
-
+          document.getElementById("searchInput").value = "";
+          document.getElementById("searchOverlay").classList.remove("active");
           saveUserState();
           fetchWeatherData();
         }
       });
-
       container.appendChild(item);
     });
-
   } catch (err) {
-    console.error("Location search error:", err);
-
-    container.innerHTML =
-      '<div style="padding:16px;text-align:center;color:rgba(255,255,255,0.4);font-size:13px;">' +
-      t("search_failed") +
-      "</div>";
+    container.innerHTML = '<div style="padding:16px;text-align:center;color:rgba(255,255,255,0.4);font-size:13px;">' + t("search_failed") + "</div>";
   }
 }
+
+function countryToFlag(code) {
+  if (!code || code.length !== 2) return "📍";
+  return String.fromCodePoint(...[...code.toUpperCase()].map(c => 127397 + c.charCodeAt(0)));
+}
+
 // ============================================
 // REVERSE GEOCODING (MAX PRECISION - Nominatim zoom=20)
 // ============================================
