@@ -339,7 +339,7 @@ Actionable Recommendation
 
 ### 🏠 Personalized Homepage
 
-<img src="assets/screenshots/persona-selection.jpeg" alt="MAUSAM GANGA Personalized Homepage" width="70%" height="420">
+<img src="assets/screenshots/persona-selection.jpeg" alt="MAUSAM GANGA Personalized Homepage" width="70%">
 
 </td>
 
