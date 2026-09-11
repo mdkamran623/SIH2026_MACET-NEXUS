@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="assets/app-logo.png" alt="Mausam Ganga Logo" width="90">
+
 # 🌦️ MAUSAM GANGA
 
 ### Personalized Weather Intelligence for India
@@ -220,7 +222,7 @@ The homepage should **adapt according to the user's selected needs** instead of 
 
 ### Example
 
-
+```
                  USER PROFILE
                        │
                        ▼
@@ -238,6 +240,7 @@ The homepage should **adapt according to the user's selected needs** instead of 
         └──────────────┼──────────────┘
                        ▼
              PERSONALIZED HOMEPAGE
+```
 
 ---
 
@@ -272,11 +275,13 @@ The proposed solution should provide:
 
 The goal of **MAUSAM GANGA** is to transform weather information from a generic forecast into a **personalized, intelligent, and user-focused weather experience**.
 
+---
 
 # 💡 Our Solution
 
 MAUSAM GANGA allows users to configure their weather experience through:
 
+```
                     USER
                       │
                       ▼
@@ -316,6 +321,9 @@ MAUSAM GANGA allows users to configure their weather experience through:
              │ Personalized   │
              │ Homepage       │
              └─────────────────┘
+```
+
+---
 
 # ✨ Key Features
 
@@ -456,7 +464,7 @@ Actionable Recommendation
                       ▼
 ┌─────────────────────────────────────────────┐
 │             Weather Data Layer              │
-│       Weather API + Forecast Signals        │
+│       OpenWeatherMap API + Forecast Signals │
 └─────────────────────┬───────────────────────┘
                       │
                       ▼
@@ -486,9 +494,9 @@ Actionable Recommendation
 
 ### Weather & Location
 
-* Weather API
+* **OpenWeatherMap API** — real-time weather, forecast & atmospheric data
 * Browser Geolocation API
-* Geocoding / reverse-geocoding services
+* BigDataCloud reverse-geocoding API
 * Real-time coordinate-based weather retrieval
 
 ### Application Intelligence
@@ -508,10 +516,11 @@ Actionable Recommendation
 
 ### Deployment
 
+* Github
 * Vercel
-* GitHub
 
 ---
+
 # 📱 Application Screenshots
 
 <div align="center">
@@ -575,129 +584,75 @@ Actionable Recommendation
 
 </table>
 </div>
----
-
-# 👥 MACET NEXUS   — Team
-
-## 🚀 Team Members
-
-> 📌 Add the real member names, photos and final roles when you are ready.
-
-### 👤  01 — Team Leader
-
-<img src="assets/screenshots/team-leader-01.jpeg" alt="Team Member 01" width="150">
-
-**Name:** MD ADIL
-
-**Role:** Team Leader • Project Lead
-
-**Responsibilities:**
-
-* Project coordination
-* SIH strategy
-* Feature planning
-* Team management
-* Final integration
-* Presentation & demonstration
 
 ---
 
-### 👤 Member 02 — Frontend / UI Developer
+# 👥 MACET NEXUS — Team
 
-<img src="assets/screenshots/team-member-02.png" alt="Team Member 02" width="150">
+<div align="center">
 
-**Name:** MD KAMRAN
+<table>
+<tr>
 
-**Role:** Frontend & UI Developer
+<td align="center" width="33%">
+<img src="assets/screenshots/team-leader-01.jpeg" width="230" style="border-radius:14px;"><br><br>
+<b>MD ADIL</b><br>
+Team Leader • Project Lead<br>
+<sub>Project coordination · SIH strategy · Feature planning · Team management · Final integration · Presentation & demonstration</sub>
+</td>
 
-**Responsibilities:**
+<td align="center" width="33%">
+<img src="assets/screenshots/team-member-02.png" width="230" style="border-radius:14px;"><br><br>
+<b>MD KAMRAN</b><br>
+Frontend & UI Developer<br>
+<sub>UI/UX implementation · Responsive design · Dashboard development · User interaction · PWA interface</sub>
+</td>
 
-* UI/UX implementation
-* Responsive design
-* Dashboard development
-* User interaction
-* PWA interface
+<td align="center" width="33%">
+<img src="assets/screenshots/team-member-03.jpeg" width="230" style="border-radius:14px;"><br><br>
+<b>MOHAMMAD SUFIYAN</b><br>
+API & Integration Developer<br>
+<sub>Weather API integration · Location services · Data processing · API error handling · Application integration</sub>
+</td>
 
----
+</tr>
+<tr>
 
-### 👤 Member 03 — Backend / API Developer
+<td align="center" width="33%">
+<img src="assets/screenshots/lucky.png" width="230" style="border-radius:14px;"><br><br>
+<b>MD KAUSAR ANSARI</b><br>
+AI / Data & Decision Engine Developer<br>
+<sub>Weather intelligence · Decision engine · Recommendation logic · Risk analysis · Data interpretation</sub>
+</td>
 
-<img src="assets/screenshots/team-member-03.jpeg" alt="Team Member 03" width="150">
+<td align="center" width="33%">
+<img src="assets/screenshots/team-member-05.jpeg" width="230" style="border-radius:14px;"><br><br>
+<b>FARIYA AKBAR</b><br>
+Research & Documentation<br>
+<sub>Research · Problem analysis · Documentation · References · Presentation support</sub>
+</td>
 
-**Name:** MOHAMMAD SUFIYAN
+<td align="center" width="33%">
+<img src="assets/team/member-05.png" width="230" style="border-radius:14px;"><br><br>
+<b>SWARN DEEP</b><br>
+Lead Presenter / Team Spokesperson<br>
+<sub>Main presenter during jury evaluation · Explaining solution & uniqueness to judges · Leading Q&A with the jury</sub>
+</td>
 
-**Role:** API & Integration Developer
+</tr>
+</table>
 
-**Responsibilities:**
-
-* Weather API integration
-* Location services
-* Data processing
-* API error handling
-* Application integration
-
----
-
-### 👤 Member 04 — AI / Data Developer
-
-<img src="assets/screenshots/lucky.png" alt="Team Member 04" width="150">
-
-**Name:** MD KAUSAR ANSARI
-
-**Role:** AI / Data & Decision Engine Developer
-
-**Responsibilities:**
-
-* Weather intelligence
-* Decision engine
-* Recommendation logic
-* Risk analysis
-* Data interpretation
-
----
-
-### 👤 Member 05 — Research / Documentation
-
-<img src="assets/screenshots/team-member-05.jpeg" alt="Team Member 05" width="150">
-
-**Name:** FARIYA AKBAR
-
-**Role:** Research & Documentation
-
-**Responsibilities:**
-
-* Research
-* Problem analysis
-* Documentation
-* References
-* Presentation support
-
----
-
----
-### 👤 Member 06 — Lead Presenter & Pitcher
-
-<img src="assets/team/member-05.png" alt="Swarn Deep" width="150">
-
- **Name:** SWARN DEEP
- **Role:** Lead Presenter / Team Spokesperson
- **Responsibilities:**
-  * Main Presenter (Pitcher) during Jury evaluation rounds
-  * Explaining the solution, business model, and uniqueness to judges
-  * Leading the Q&A session and handling jury questions effectively
- 
----
-
-
-
+<br>
 
 ## 📸 Complete Team
 
-<img src="assets/team/team-photo.jpg" alt="MACET NEXUS Team" width="100%">
+<img src="assets/team/team-photo.jpg" alt="MACET NEXUS Team" width="100%" style="border-radius:14px;">
 
 ### **MACET NEXUS**
 
 **Building technology for smarter weather decisions.**
+
+</div>
 
 ---
 
@@ -761,19 +716,15 @@ Possible future improvements include:
 * 🔗 Integration with additional public weather datasets
 
 ---
+<div align="center">
 
 # 🚀 Live Demo
 
-<div align="center">
-
-### 🌦️ Try MAUSAM GANGA
-
-**Live Prototype:**
-
-https://muskan-7-august.netlify.app/
+<a href="https://sih-2026-macet-nexus.vercel.app/">
+  <img src="https://img.shields.io/badge/🌐%20OPEN%20LIVE%20APP-MAUSAM%20GANGA-2E5945?style=for-the-badge">
+</a>
 
 </div>
-
 ---
 
 # 💻 Run Locally
@@ -812,6 +763,7 @@ Open with Live Server
 
 # 📂 Suggested Project Structure
 
+```
 SIH2026_MACET-NEXUS/
 │
 ├── index.html
@@ -841,12 +793,16 @@ SIH2026_MACET-NEXUS/
 │       └── team-photo.jpg
 │
 └── README.md
+```
 
 ---
 
 # 🔐 Configuration & API
 
-The application uses external weather/location services for retrieving weather and location-related information.
+The application uses **OpenWeatherMap** as its primary weather data provider, along with **BigDataCloud** for free, CORS-enabled reverse geocoding.
+
+* **Weather Data:** [OpenWeatherMap API](https://openweathermap.org/api) — current conditions, hourly & daily forecast, atmospheric signals
+* **Reverse Geocoding:** [BigDataCloud Reverse Geocoding API](https://www.bigdatacloud.com/reverse-geocoding) — converts GPS coordinates into readable location names
 
 Before publishing a production version:
 
@@ -863,7 +819,8 @@ Before publishing a production version:
 * **Smart India Hackathon 2026**
 * **India Meteorological Department (IMD)**
 * **Ministry of Earth Sciences (MoES)**
-* Weather API documentation
+* **OpenWeatherMap API documentation** — https://openweathermap.org/api
+* **BigDataCloud Reverse Geocoding API documentation** — https://www.bigdatacloud.com/reverse-geocoding
 * Browser Geolocation API documentation
 * Progressive Web App documentation
 
@@ -876,13 +833,13 @@ Before publishing a production version:
 | 🏆 Hackathon         | Smart India Hackathon 2026                         |
 | 🆔 Problem Statement | SIH26076                                           |
 | 📌 Category          | Software                                           |
-| 🌦️ Project          | MAUSAM GANGA                                        |
+| 🌦️ Project          | MAUSAM GANGA                                       |
 | 👥 Team              | MACET NEXUS                                        |
 | 🏫 Institution       | Maulana Azad College of Engineering and Technology |
 | 📍 Location          | Patna, Bihar, India                                |
 | 📱 Platform          | Progressive Web App                                |
 | 🚀 Prototype         | Ready                                              |
-| 🌐 Deployment        | Github, Vercel                                            |
+| 🌐 Deployment        | GitHub, Netlify                                    |
 
 ---
 
@@ -896,7 +853,7 @@ Before publishing a production version:
 
 <br>
 
-### 👨‍💻 Built by **MACET NEXUS **
+### 👨‍💻 Built by **MACET NEXUS**
 
 **For Smart India Hackathon 2026**
 
@@ -914,8 +871,8 @@ Before publishing a production version:
 
 <div align="center">
 
-### 🏆 SIH 2026 • MACET NEXUS  • 
+### 🏆 SIH 2026 • MACET NEXUS
 
-**© 2026 MACET NEXUS **
+**© 2026 MACET NEXUS**
 
 </div>
