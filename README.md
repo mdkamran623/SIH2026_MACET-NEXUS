@@ -587,7 +587,7 @@ Actionable Recommendation
 
 ---
 
-# 👥 Team : MACET NEXUS
+# 👥 Team MACET NEXUS
 
 <div align="center">
 
@@ -602,10 +602,7 @@ Team Leader • Project Lead<br>
 </td>
 
 <td align="center" width="50%" valign="top">
-<img src="assets/screenshots/team-member-02.png"
-     width="280"
-     height="280
-     style="border-radius:16px; object-fit:cover;"><br><br>
+<img src="assets/screenshots/team-member-02.png" width="280" style="border-radius:16px;"><br><br>
 <b>MD KAMRAN</b><br>
 Frontend & UI Developer<br>
 <sub>UI/UX implementation · Responsive design · Dashboard development · User interaction · PWA interface</sub>
