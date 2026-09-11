@@ -587,60 +587,71 @@ Actionable Recommendation
 
 ---
 
-# 👥 MACET NEXUS — Team
+# 👥 Team : MACET NEXUS
 
 <div align="center">
 
 <table>
 <tr>
 
-<td align="center" width="33%">
-<img src="assets/screenshots/team-leader-01.jpeg" width="230" style="border-radius:14px;"><br><br>
+<td align="center" width="50%" valign="top">
+<img src="assets/screenshots/team-leader-01.jpeg" width="210" style="border-radius:16px;"><br><br>
 <b>MD ADIL</b><br>
 Team Leader • Project Lead<br>
 <sub>Project coordination · SIH strategy · Feature planning · Team management · Final integration · Presentation & demonstration</sub>
 </td>
 
-<td align="center" width="33%">
-<img src="assets/screenshots/team-member-02.png" width="230" style="border-radius:14px;"><br><br>
+<td align="center" width="50%" valign="top">
+<img src="assets/screenshots/team-member-02.png"
+     width="280"
+     height="280
+     style="border-radius:16px; object-fit:cover;"><br><br>
 <b>MD KAMRAN</b><br>
 Frontend & UI Developer<br>
 <sub>UI/UX implementation · Responsive design · Dashboard development · User interaction · PWA interface</sub>
 </td>
 
-<td align="center" width="33%">
-<img src="assets/screenshots/team-member-03.jpeg" width="230" style="border-radius:14px;"><br><br>
+</tr>
+
+<tr>
+
+<td align="center" width="50%" valign="top">
+<img src="assets/screenshots/team-member-03.jpeg" width="210" style="border-radius:16px;"><br><br>
 <b>MOHAMMAD SUFIYAN</b><br>
 API & Integration Developer<br>
 <sub>Weather API integration · Location services · Data processing · API error handling · Application integration</sub>
 </td>
 
-</tr>
-<tr>
-
-<td align="center" width="33%">
-<img src="assets/screenshots/lucky.png" width="230" style="border-radius:14px;"><br><br>
+<td align="center" width="50%" valign="top">
+<img src="assets/screenshots/lucky.png" width="280" style="border-radius:16px;"><br><br>
 <b>MD KAUSAR ANSARI</b><br>
 AI / Data & Decision Engine Developer<br>
 <sub>Weather intelligence · Decision engine · Recommendation logic · Risk analysis · Data interpretation</sub>
 </td>
 
-<td align="center" width="33%">
-<img src="assets/screenshots/team-member-05.jpeg" width="230" style="border-radius:14px;"><br><br>
+</tr>
+
+<tr>
+
+<td align="center" width="50%" valign="top">
+<img src="assets/screenshots/team-member-05.jpeg" width="210" style="border-radius:16px;"><br><br>
 <b>FARIYA AKBAR</b><br>
 Research & Documentation<br>
 <sub>Research · Problem analysis · Documentation · References · Presentation support</sub>
 </td>
 
-<td align="center" width="33%">
-<img src="assets/team/member-05.png" width="230" style="border-radius:14px;"><br><br>
+<td align="center" width="50%" valign="top">
+<img src="assets/team/member-05.png" width="210" style="border-radius:16px;"><br><br>
 <b>SWARN DEEP</b><br>
 Lead Presenter / Team Spokesperson<br>
 <sub>Main presenter during jury evaluation · Explaining solution & uniqueness to judges · Leading Q&A with the jury</sub>
 </td>
 
 </tr>
+
 </table>
+
+</div>
 
 <br>
 
@@ -727,39 +738,7 @@ Possible future improvements include:
 </div>
 ---
 
-# 💻 Run Locally
 
-### 1. Clone the repository
-
-```bash
-git clone https://github.com/mdkamran623/SIH2026_MACET-NEXUS.git
-```
-
-### 2. Open the project
-
-```bash
-cd SIH2026_MACET-NEXUS
-```
-
-### 3. Run the application
-
-Because this is a web/PWA project, run it using a local development server.
-
-For example, with VS Code:
-
-```text
-Install Live Server
-        ↓
-Open index.html
-        ↓
-Right Click
-        ↓
-Open with Live Server
-```
-
-> For browser geolocation and PWA functionality, running through a local server is recommended instead of opening the HTML file directly.
-
----
 
 # 📂 Suggested Project Structure
 
