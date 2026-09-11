@@ -323,6 +323,8 @@ Actionable Recommendation
 
 # 📱 Application Screenshots
 
+<div align="center">
+  
 ## 🎉 Welcome Page
 
 <img src="assets/screenshots/welcome.jpeg" alt="MAUSAM GANGA Homepage" width="50%">
@@ -344,7 +346,7 @@ Actionable Recommendation
 ### 🤖 AI Weather Intelligence
 
 <img src="assets/screenshots/ai-dashboard.jpeg" alt="AI Weather Intelligence" width="50%">
-
+</div>
 ---
 
 # 👥 MACET NEXUS 2024  — Team
