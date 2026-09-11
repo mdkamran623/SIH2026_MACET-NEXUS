@@ -585,7 +585,7 @@ Actionable Recommendation
 
 ### 👤  01 — Team Leader
 
-<img src="assets/team/member-01.png" alt="Team Member 01" width="150">
+<img src="assets/screenshots/team-leader-01.jpeg" alt="Team Member 01" width="150">
 
 **Name:** MD ADIL
 
@@ -604,7 +604,7 @@ Actionable Recommendation
 
 ### 👤 Member 02 — Frontend / UI Developer
 
-<img src="assets/team/member-02.png" alt="Team Member 02" width="150">
+<img src="assets/screenshots/team-member-02.png" alt="Team Member 02" width="150">
 
 **Name:** MD KAMRAN
 
@@ -622,7 +622,7 @@ Actionable Recommendation
 
 ### 👤 Member 03 — Backend / API Developer
 
-<img src="assets/team/member-03.png" alt="Team Member 03" width="150">
+<img src="assets/screenshots/team-member-03.jpeg" alt="Team Member 03" width="150">
 
 **Name:** MOHAMMAD SUFIYAN
 
@@ -640,7 +640,7 @@ Actionable Recommendation
 
 ### 👤 Member 04 — AI / Data Developer
 
-<img src="assets/team/member-04.png" alt="Team Member 04" width="150">
+<img src="assets/screenshots/lucky.png" alt="Team Member 04" width="150">
 
 **Name:** MD KAUSAR ANSARI
 
@@ -658,7 +658,7 @@ Actionable Recommendation
 
 ### 👤 Member 05 — Research / Documentation
 
-<img src="assets/team/member-05.png" alt="Team Member 05" width="150">
+<img src="assets/screenshots/team-member-05.jpeg" alt="Team Member 05" width="150">
 
 **Name:** FARIYA AKBAR
 
@@ -812,7 +812,6 @@ Open with Live Server
 
 # 📂 Suggested Project Structure
 
-```text
 SIH2026_MACET-NEXUS/
 │
 ├── index.html
@@ -842,7 +841,6 @@ SIH2026_MACET-NEXUS/
 │       └── team-photo.jpg
 │
 └── README.md
-```
 
 ---
 
