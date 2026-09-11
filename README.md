@@ -320,20 +320,18 @@ Actionable Recommendation
 * GitHub
 
 ---
-
 # 📱 Application Screenshots
 
 <div align="center">
 
-## 🎉 Welcome Page
-
 <table>
 <tr>
+
 <td align="center" width="50%">
 
 ### 🎉 Welcome Page
 
-<img src="assets/screenshots/welcome.jpeg" alt="MAUSAM GANGA Welcome Page" width="100%">
+<img src="assets/screenshots/welcome.jpeg" alt="MAUSAM GANGA Welcome Page" width="70%">
 
 </td>
 
@@ -341,17 +339,19 @@ Actionable Recommendation
 
 ### 🏠 Personalized Homepage
 
-<img src="assets/screenshots/persona-selection.jpeg" alt="MAUSAM GANGA Personalized Homepage" width="100%">
+<img src="assets/screenshots/persona-selection.jpeg" alt="MAUSAM GANGA Personalized Homepage" width="70%">
 
 </td>
+
 </tr>
 
 <tr>
+
 <td align="center" width="50%">
 
 ### 📍 Select Language
 
-<img src="assets/screenshots/location.jpeg" alt="Language Selection" width="100%">
+<img src="assets/screenshots/location.jpeg" alt="Language Selection" width="70%">
 
 </td>
 
@@ -359,28 +359,30 @@ Actionable Recommendation
 
 ### 🌦️ Weather Dashboard
 
-<img src="assets/screenshots/homepage.jpeg" alt="Weather Dashboard" width="100%">
+<img src="assets/screenshots/homepage.jpeg" alt="Weather Dashboard" width="70%">
 
 </td>
+
 </tr>
 
 <tr>
+
 <td align="center" width="50%">
 
 ### 🤖 AI Weather Intelligence
 
-<img src="assets/screenshots/ai-dashboard.jpeg" alt="AI Weather Intelligence" width="100%">
+<img src="assets/screenshots/ai-dashboard.jpeg" alt="AI Weather Intelligence" width="70%">
 
 </td>
 
 <td align="center" width="50%">
 
 </td>
+
 </tr>
+
 </table>
-
 </div>
-
 ---
 
 # 👥 MACET NEXUS   — Team
