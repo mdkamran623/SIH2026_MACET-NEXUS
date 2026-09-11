@@ -61,7 +61,7 @@ const WEATHER_CODES = {
   67: { label: "Freezing rain", icon: "🌧️", bg: "rain" },
   71: { label: "Slight snow", icon: "🌨️", bg: "snow" },
   73: { label: "Snow", icon: "❄️", bg: "snow" },
-  75: { label: "Heavy snow", icon: "❄️", bg: "snow" },
+  75: { label: "HeZavy snow", icon: "❄️", bg: "snow" },
   77: { label: "Snow grains", icon: "🌨️", bg: "snow" },
   80: { label: "Rain showers", icon: "🌦️", bg: "rain" },
   81: { label: "Rain showers", icon: "🌧️", bg: "rain" },
@@ -702,31 +702,33 @@ function setText(id, text) {
 
 // ============================================
 // LOCATION SEARCH
+// ==========================================
+
 // ============================================
-// ============================================
-// LOCATION SEARCH — SMART INDIA PRIORITY
+// LOCATION SEARCH
 // ============================================
 async function searchLocations(query, container, isOnboarding = false) {
   try {
-    const cleanQuery = query.trim().replace(/\s+/g, " ");
+    const cleanQuery = query.trim();
 
-    if (cleanQuery.length < 2) return;
+    if (cleanQuery.length < 2) {
+      container.innerHTML = "";
+      return;
+    }
 
     const langCode = (state.user.language || "en").substring(0, 2);
 
-    // Get multiple results instead of only relying on API's first result
     const res = await fetch(
-      `https://geocoding-api.open-meteo.com/v1/search?name=${encodeURIComponent(cleanQuery)}&count=10&language=${langCode}&format=json`
+      `https://geocoding-api.open-meteo.com/v1/search?name=${encodeURIComponent(cleanQuery)}&count=8&language=${langCode}&format=json`
     );
 
     if (!res.ok) {
-      throw new Error(`Geocoding API HTTP ${res.status}`);
+      throw new Error(`Geocoding HTTP ${res.status}`);
     }
 
     const data = await res.json();
-    let results = Array.isArray(data.results) ? data.results : [];
 
-    if (results.length === 0) {
+    if (!data.results || data.results.length === 0) {
       container.innerHTML =
         '<div style="padding:16px;text-align:center;color:rgba(255,255,255,0.4);font-size:13px;">' +
         t("no_cities") +
@@ -734,23 +736,8 @@ async function searchLocations(query, container, isOnboarding = false) {
       return;
     }
 
-    const q = cleanQuery.toLowerCase();
-
-    // Smart ranking:
-    // 1. Exact city-name match
-    // 2. India result
-    // 3. Higher population
-    results.sort((a, b) => {
-      const aName = (a.name || "").toLowerCase();
-      const bName = (b.name || "").toLowerCase();
-
-      const aExact = aName === q ? 1 : 0;
-      const bExact = bName === q ? 1 : 0;
-
-      if (aExact !== bExact) {
-        return bExact - aExact;
-      }
-
+    // 🇮🇳 India results first
+    data.results.sort((a, b) => {
       const aIndia = a.country_code === "IN" ? 1 : 0;
       const bIndia = b.country_code === "IN" ? 1 : 0;
 
@@ -763,42 +750,22 @@ async function searchLocations(query, container, isOnboarding = false) {
 
     container.innerHTML = "";
 
-    results.forEach(loc => {
+    data.results.forEach(loc => {
       const item = document.createElement("div");
       item.className = "location-suggestion-item";
 
       const countryFlag = countryToFlag(loc.country_code);
 
-      const locationParts = [];
-
-      if (loc.name) locationParts.push(loc.name);
-
-      if (loc.admin1 && loc.admin1 !== loc.name) {
-        locationParts.push(loc.admin1);
-      }
-
-      if (loc.country && loc.country !== loc.name) {
-        locationParts.push(loc.country);
-      }
-
-      const displayName = locationParts.join(", ");
-
-      item.innerHTML = `
-        <span>${countryFlag}</span>
-        <span>
-          <strong>${loc.name || "Unknown"}</strong>
-          ${loc.admin1 ? `, ${loc.admin1}` : ""}
-          ${loc.country ? `, ${loc.country}` : ""}
-        </span>
-      `;
+      item.innerHTML =
+        `<span>${countryFlag}</span> ` +
+        `<span><strong>${loc.name}</strong>, ` +
+        `${loc.admin1 || ""} ${loc.country || ""}</span>`;
 
       item.addEventListener("click", () => {
         state.user.location = {
-          name: displayName,
+          name: `${loc.name}${loc.admin1 ? ", " + loc.admin1 : ""}`,
           lat: Number(loc.latitude),
-          lon: Number(loc.longitude),
-          source: "search",
-          updatedAt: Date.now()
+          lon: Number(loc.longitude)
         };
 
         if (isOnboarding) {
@@ -808,19 +775,21 @@ async function searchLocations(query, container, isOnboarding = false) {
             locationInput.value = state.user.location.name;
           }
 
-          updateGetStartedButton();
+          const btnGetStarted = document.getElementById("btnGetStarted");
+
+          if (btnGetStarted) {
+            btnGetStarted.disabled =
+              state.user.personas.length === 0;
+          }
+
           container.innerHTML = "";
+
         } else {
           const searchInput = document.getElementById("searchInput");
           const searchOverlay = document.getElementById("searchOverlay");
 
-          if (searchInput) {
-            searchInput.value = "";
-          }
-
-          if (searchOverlay) {
-            searchOverlay.classList.remove("active");
-          }
+          if (searchInput) searchInput.value = "";
+          if (searchOverlay) searchOverlay.classList.remove("active");
 
           saveUserState();
           fetchWeatherData();
@@ -839,7 +808,6 @@ async function searchLocations(query, container, isOnboarding = false) {
       "</div>";
   }
 }
-
 // ============================================
 // REVERSE GEOCODING (MAX PRECISION - Nominatim zoom=20)
 // ============================================
