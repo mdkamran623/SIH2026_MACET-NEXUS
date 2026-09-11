@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/app-logo.png" alt="Mausam Ganga Logo" width="90">
+<img src="assets/app-logo.png" alt="Mausam Ganga Logo" width="210">
 
 # 🌦️ MAUSAM GANGA
 
