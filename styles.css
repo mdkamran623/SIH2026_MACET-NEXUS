@@ -3488,3 +3488,150 @@ body {
     font-size: 14px;
     line-height: 1;
 }
+
+
+/* ============================================================
+   FINAL MOBILE WELCOME STABILITY FIX
+   Fix: welcome page shaking/jumping after intro on phones
+   Desktop remains unchanged
+   ============================================================ */
+
+@media (max-width: 600px) {
+
+  html,
+  body {
+    width: 100%;
+    max-width: 100%;
+    overflow-x: hidden !important;
+    overscroll-behavior-x: none;
+  }
+
+  #app {
+    width: 100%;
+    max-width: 100%;
+    overflow-x: hidden !important;
+  }
+
+  /* Stable mobile viewport */
+  .welcome-page {
+    width: 100% !important;
+    min-width: 0 !important;
+
+    /* IMPORTANT: don't force dynamic viewport height */
+    height: auto !important;
+    min-height: 100svh !important;
+
+    padding:
+      18px
+      14px
+      max(18px, env(safe-area-inset-bottom)) !important;
+
+    overflow: hidden !important;
+
+    /* Prevent browser overscroll movement */
+    overscroll-behavior: none;
+    touch-action: pan-y;
+  }
+
+  /* Keep welcome content completely stable */
+  .welcome-content {
+    width: 100% !important;
+    max-width: 430px !important;
+
+    margin: 0 auto !important;
+
+    transform: none;
+    will-change: auto;
+
+    /* Keep entry animation but don't continuously move layout */
+    animation: welcomeContentMobileIn .55s ease-out both !important;
+  }
+
+  /* Stop animated decorative rings from causing mobile visual jitter */
+  .welcome-page::before,
+  .welcome-page::after {
+    animation: none !important;
+    transform: none !important;
+  }
+
+  /* Keep background decoration inside viewport */
+  .welcome-page::before,
+  .welcome-page::after {
+    max-width: 75vw !important;
+    max-height: 75vw !important;
+    pointer-events: none !important;
+  }
+
+  /* Stable logo */
+  .welcome-logo .logo-icon-img {
+    animation: none !important;
+    transform: none !important;
+    will-change: auto;
+  }
+
+  /* Stable feature cards after entrance */
+  .welcome-features .feature-item {
+    animation-fill-mode: both !important;
+    will-change: opacity, transform;
+  }
+
+  /* Prevent accidental horizontal expansion */
+  .welcome-logo,
+  .welcome-features,
+  .feature-item,
+  .welcome-page .btn-primary {
+    min-width: 0 !important;
+    max-width: 100% !important;
+  }
+
+  .welcome-page .btn-primary {
+    width: 100% !important;
+    transform: none;
+  }
+}
+
+/* Mobile welcome entrance */
+@keyframes welcomeContentMobileIn {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 18px, 0);
+  }
+
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+/* Very small phones */
+@media (max-width: 360px) {
+
+  .welcome-page {
+    min-height: 100svh !important;
+    padding-left: 10px !important;
+    padding-right: 10px !important;
+  }
+
+  .welcome-content {
+    max-width: 100% !important;
+  }
+
+  .welcome-logo h1 {
+    font-size: clamp(34px, 12vw, 44px) !important;
+  }
+
+  .welcome-features {
+    gap: 7px !important;
+  }
+}
+
+/* Respect devices that prefer reduced motion */
+@media (prefers-reduced-motion: reduce) {
+
+  .welcome-page *,
+  .welcome-page::before,
+  .welcome-page::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}
