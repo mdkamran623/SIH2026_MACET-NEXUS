@@ -447,46 +447,6 @@ Actionable Recommendation
 
 ---
 
-# 🏗️ Technical Architecture
-
-```text
-┌─────────────────────────────────────────────┐
-│                  USER                       │
-└─────────────────────┬───────────────────────┘
-                      │
-                      ▼
-┌─────────────────────────────────────────────┐
-│             MAUSAM GANGA UI                 │
-│     Responsive Web / Progressive Web App    │
-└─────────────────────┬───────────────────────┘
-                      │
-          ┌───────────┼────────────┐
-          ▼           ▼            ▼
-      Location     Persona      Language
-       Module      Module        Module
-          │           │            │
-          └───────────┼────────────┘
-                      ▼
-┌─────────────────────────────────────────────┐
-│             Weather Data Layer              │
-│       OpenWeatherMap API + Forecast Signals │
-└─────────────────────┬───────────────────────┘
-                      │
-                      ▼
-┌─────────────────────────────────────────────┐
-│          Decision / Intelligence Layer      │
-│     Rules • Risk • Trends • Recommendations │
-└─────────────────────┬───────────────────────┘
-                      │
-                      ▼
-┌─────────────────────────────────────────────┐
-│          Personalized Homepage              │
-│ Weather • Forecast • Alerts • Insights      │
-└─────────────────────────────────────────────┘
-```
-
----
-
 # 🛠️ Tech Stack
 
 ### Frontend
@@ -782,7 +742,7 @@ SIH2026_MACET-NEXUS/
 
 The application uses **OpenWeatherMap** as its primary weather data provider, along with **BigDataCloud** for free, CORS-enabled reverse geocoding.
 
-* **Weather Data:** [OpenWeatherMap API](https://openweathermap.org/api) — current conditions, hourly & daily forecast, atmospheric signals
+* **Weather Data:** [OPEN-METEO-API]( https://api.open-meteo.com/) — current conditions, hourly & daily forecast, atmospheric signals
 * **Reverse Geocoding:** [BigDataCloud Reverse Geocoding API](https://www.bigdatacloud.com/reverse-geocoding) — converts GPS coordinates into readable location names
 
 Before publishing a production version:
@@ -799,11 +759,35 @@ Before publishing a production version:
 
 * **Smart India Hackathon 2026**
 * **India Meteorological Department (IMD)**
-* **Ministry of Earth Sciences (MoES)**
-* **OpenWeatherMap API documentation** — https://openweathermap.org/api
-* **BigDataCloud Reverse Geocoding API documentation** — https://www.bigdatacloud.com/reverse-geocoding
-* Browser Geolocation API documentation
-* Progressive Web App documentation
+* **Progressive Web App documentation**
+  
+* Open-Meteo Weather Forecast API
+   Current Weather, Hourly & 7-Day Forecast Data
+   https://api.open-meteo.com/v1/forecast
+
+* Progressive Web App documentation Open-Meteo Geocoding API
+   Location Search & Latitude/Longitude Retrieval
+   https://geocoding-api.open-meteo.com/v1/search
+
+* Progressive Web App documentation Open-Meteo Air Quality API
+   AQI, PM2.5, PM10 & O₃ Data
+   https://air-quality-api.open-meteo.com/v1/air-quality
+
+* Progressive Web App documentation Nominatim / OpenStreetMap Reverse Geocoding API
+   GPS Coordinates → Location Name
+   https://nominatim.openstreetmap.org/reverse
+
+* Progressive Web App documentation BigDataCloud Reverse Geocoding API
+   Fallback GPS Location Resolution
+   https://api.bigdatacloud.net/data/reverse-geocode-client
+
+* Progressive Web App documentation India Meteorological Department (IMD)
+   Meteorological & Weather-Service Reference
+   https://mausam.imd.gov.in/
+
+* Progressive Web App documentation Ministry of Earth Sciences (MoES), Government of India
+   SIH26076 Domain & Problem-Statement Reference
+   https://moes.gov.in/
 
 ---
 
