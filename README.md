@@ -10,6 +10,11 @@
 Problem Statement Title	
 Development of personalized homepage for 'Mausam' mobile application:
 Organization	Ministry of Earth Sciences (MoES)
+<div align"center">
+<img src="https://img.icons8.com/?size=100&id=HgrhrvtEzvc1&format=png&color=000000" alt="India Flag logo" width="80">
+</div>
+
+**BUILT FOR INDIA • POWERED BY OPEN-METEO.**
 
 ### Developed by **MACET NEXUS**
 
