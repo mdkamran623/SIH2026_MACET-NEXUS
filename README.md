@@ -638,7 +638,7 @@ Research & Documentation<br>
 </td>
 
 <td align="center" width="50%" valign="top">
-<img src="assets/team/member-05.png" width="210" style="border-radius:16px;"><br><br>
+<img src="assets/screenshots/team-leader-06.jpeg" width="210" style="border-radius:16px;"><br><br>
 <b>SWARN DEEP</b><br>
 Lead Presenter / Team Spokesperson<br>
 <sub>Main presenter during jury evaluation · Explaining solution & uniqueness to judges · Leading Q&A with the jury</sub>
