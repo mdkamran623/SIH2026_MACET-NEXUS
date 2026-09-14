@@ -375,7 +375,7 @@ function loadUserState() {
   }
 }
 
-// ✅ यह NEW function यहाँ ADD करें
+
 function updateLocationDisplay() {
   if (!state.user.location) return;
   const name = state.user.location.name || 'My Location';
@@ -726,6 +726,7 @@ async function searchLocations(query, container, isOnboarding = false) {
           if (btnGetStarted) btnGetStarted.disabled = state.user.personas.length === 0;
           container.innerHTML = "";
         } else {
+           updateLocationDisplay();
           document.getElementById("searchInput").value = "";
           document.getElementById("searchOverlay").classList.remove("active");
           saveUserState();
@@ -978,7 +979,8 @@ function renderWeather() {
   document.getElementById("currentTemp").textContent = temp;
   document.getElementById("currentCondition").textContent = info.label;
   document.getElementById("feelsLike").textContent = t("feels_like") + " " + feels + "°";
-  document.getElementById("heroLocation").textContent = state.user.location.name;
+  // document.getElementById("heroLocation").textContent = state.user.location.name;
+  updateLocationDisplay();
   document.getElementById("qmHumidity").textContent = `${w.current.relative_humidity_2m}%`;
   document.getElementById("qmWind").textContent = Math.round(w.current.wind_speed_10m);
   const uvIndex = getSafeArrayValue(w.hourly?.uv_index, getHourlyIndex(w), 0);
